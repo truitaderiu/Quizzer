@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+/*.pdf
+**/*.pdf
+/Exàmens*
+/Exa*
+.impeccable/
+*.local

@@ -1,0 +1,90 @@
+/* Swiss Technical Manual (Braun / Dieter Rams) Design Tokens */
+
+:root {
+  color-scheme: light dark;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+:root {
+  /* Surfaces */
+  --bg-ground: light-dark(#F2F2EE, #141413);
+  --bg-surface: light-dark(#FAFAF8, #1C1C1A);
+  --bg-well: light-dark(#E8E8E2, #252522);
+  --bg-well-hover: light-dark(#DFDFD7, #2E2E2A);
+  --bg-inset: light-dark(#ECECE6, #181816);
+
+  /* Rules / Borders */
+  --border-subtle: light-dark(#D4D4CC, #32322E);
+  --border-strong: light-dark(#AEAEA3, #4D4D46);
+
+  /* Ink */
+  --ink-primary: light-dark(#161614, #F0F0EB);
+  --ink-secondary: light-dark(#4B4B44, #B8B8AF);
+  --ink-muted: light-dark(#6A6A61, #919188);
+  --ink-inverse: light-dark(#FAFAF8, #141413);
+
+  /* Signal Accent — Braun red-orange */
+  --accent: light-dark(#D6381C, #EB5234);
+  --accent-hover: light-dark(#B52C14, #F26B50);
+  --accent-ink: light-dark(#FFFFFF, #141413);
+  --accent-subtle: light-dark(rgba(214, 56, 28, 0.08), rgba(235, 82, 52, 0.14));
+  --accent-border: light-dark(rgba(214, 56, 28, 0.35), rgba(235, 82, 52, 0.45));
+
+  /* Semantic Status */
+  --status-ok: light-dark(#186A3B, #43C27B);
+  --status-ok-bg: light-dark(#E5F2EA, rgba(67, 194, 123, 0.14));
+  --status-ok-border: light-dark(#9CCAB0, rgba(67, 194, 123, 0.45));
+
+  --status-err: light-dark(#B9281A, #F25F50);
+  --status-err-bg: light-dark(#FBECEB, rgba(242, 95, 80, 0.14));
+  --status-err-border: light-dark(#E4AAA4, rgba(242, 95, 80, 0.45));
+
+  --status-warn: light-dark(#8F5206, #E5A93B);
+  --status-warn-bg: light-dark(#FAF1DF, rgba(229, 169, 59, 0.14));
+  --status-warn-border: light-dark(#DFC186, rgba(229, 169, 59, 0.45));
+
+  /* Typography */
+  --font-sans: 'Public Sans', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.875rem;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Radii — crisp technical corners */
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+
+  /* Layout */
+  --topbar-h: 52px;
+  --container-max: 1180px;
+  --prose-max: 68ch;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 140ms;
+  --dur-med: 200ms;
+}
